@@ -1,0 +1,1 @@
+savedcmd_proc_inspector.ko := ld -r -m elf_x86_64 -z noexecstack --no-warn-rwx-segments --build-id=sha1 --force-group-allocation  -T /usr/lib/modules/7.3.7-arch1-1/build/scripts/module.lds -o proc_inspector.ko proc_inspector.o proc_inspector.mod.o .module-common.o
